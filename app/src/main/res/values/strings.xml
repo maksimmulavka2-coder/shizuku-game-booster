@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shizuku Game Booster</string>
+
+    <string name="tab_boost">Буст</string>
+    <string name="tab_games">Игры</string>
+
+    <string name="status_not_running_title">Shizuku не запущен</string>
+    <string name="status_not_running_desc">Установите Shizuku и запустите его через беспроводную отладку или adb. Без root.</string>
+    <string name="status_no_permission_title">Нет разрешения Shizuku</string>
+    <string name="status_no_permission_desc">Разрешите приложению доступ к Shizuku, чтобы применять твики.</string>
+    <string name="status_ready_title">Shizuku готов</string>
+    <string name="status_ready_desc">Все команды выполняются через Shizuku без root-доступа.</string>
+    <string name="action_open_guide">Инструкция</string>
+    <string name="action_grant">Разрешить</string>
+
+    <string name="boost_title">Игровой режим</string>
+    <string name="boost_on">Твики применены. Выключите, чтобы вернуть настройки.</string>
+    <string name="boost_off">Включите перед запуском игры или запускайте игры со вкладки «Игры».</string>
+    <string name="boost_working">Выполняю команды…</string>
+    <string name="boost_applied">Игровой режим включён</string>
+    <string name="boost_restored">Настройки восстановлены</string>
+    <string name="boost_shizuku_not_ready">Сначала запустите Shizuku и выдайте разрешение</string>
+    <string name="tweaks_section">Твики в игровом режиме</string>
+    <string name="tweak_requires_api">Требуется Android %1$s+</string>
+    <string name="tweak_failed">Ошибка: %1$s</string>
+
+    <string name="tweak_kill_title">Очистка фона</string>
+    <string name="tweak_kill_desc">am kill-all — завершает фоновые процессы других приложений, освобождая ОЗУ. Не восстанавливается (приложения перезапустятся сами).</string>
+    <string name="tweak_animations_title">Отключить анимации</string>
+    <string name="tweak_animations_desc">Масштабы анимаций окна, переходов и аниматора = 0. Интерфейс становится мгновенным, меньше нагрузка при переключениях.</string>
+    <string name="tweak_performance_title">Фиксированный режим производительности</string>
+    <string name="tweak_performance_desc">cmd power set-fixed-performance-mode-enabled true — CPU/GPU держат высокие частоты (Android 10+). Больше расход батареи и нагрев.</string>
+    <string name="tweak_dnd_title">Не беспокоить</string>
+    <string name="tweak_dnd_desc">Режим «только важные» — уведомления не отвлекают во время игры. Предыдущий режим возвращается при выключении.</string>
+    <string name="tweak_refresh_title">Максимальная частота экрана</string>
+    <string name="tweak_refresh_desc">Поднимает минимальную частоту обновления до пиковой (90/120/144 Гц), чтобы система не снижала её в игре.</string>
+    <string name="tweak_battery_title">Выключить энергосбережение</string>
+    <string name="tweak_battery_desc">Отключает режим энергосбережения, который ограничивает частоты и фоновую синхронизацию.</string>
+
+    <string name="games_search">Поиск приложения</string>
+    <string name="games_play">Играть</string>
+    <string name="games_empty">Приложения не найдены</string>
+    <string name="games_launch_hint">«Играть» включает игровой режим и запускает приложение.</string>
+    <string name="game_launch_failed">Не удалось запустить %1$s</string>
+</resources>
