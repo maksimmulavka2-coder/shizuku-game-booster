@@ -1,6 +1,6 @@
 package com.gamebooster.shizuku.shizuku
 
-import rikka.shizuku.Shizuku
+import rikka.shizuku.ShizukuRemoteProcess
 
 object Shell {
 
@@ -9,7 +9,7 @@ object Shell {
     }
 
     fun exec(command: String): Result {
-        val process = Shizuku.newProcess(arrayOf("sh", "-c", command), null, null)
+        val process = ShizukuRemoteProcess(arrayOf("sh", "-c", command), null, null)
         return try {
             val stdout = process.inputStream.bufferedReader().use { it.readText() }
             val stderr = process.errorStream.bufferedReader().use { it.readText() }
