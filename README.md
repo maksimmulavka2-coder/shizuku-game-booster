@@ -63,7 +63,7 @@ app/src/main/java/com/gamebooster/shizuku/
 ├── MainActivity.kt          # точка входа, Compose
 ├── shizuku/
 │   ├── ShizukuManager.kt    # статус binder'а и разрешения
-│   └── Shell.kt             # выполнение команд через Shizuku.newProcess
+│   └── Shell.kt             # выполнение команд через ShizukuRemoteProcess
 ├── boost/
 │   ├── Tweak.kt             # твики: apply/restore
 │   └── BoostManager.kt      # применение профиля, сохранение исходных значений

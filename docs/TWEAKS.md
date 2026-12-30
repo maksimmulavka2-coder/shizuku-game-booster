@@ -1,6 +1,6 @@
 # Твики: команды, эффект, откат
 
-Все команды выполняются через `Shizuku.newProcess(arrayOf("sh", "-c", cmd), null, null)` с правами shell (uid 2000) — без root. Перед применением исходные значения читаются через `settings get` и сохраняются в SharedPreferences (`boost/saved_values`), откат выполняется в обратном порядке.
+Все команды выполняются через `ShizukuRemoteProcess(arrayOf("sh", "-c", cmd), null, null)` с правами shell (uid 2000) — без root. Перед применением исходные значения читаются через `settings get` и сохраняются в SharedPreferences (`boost/saved_values`), откат выполняется в обратном порядке.
 
 ## 1. Очистка фона (`kill_background`)
 
